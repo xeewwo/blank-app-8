@@ -1,1 +1,9 @@
-streamlit
+# requirements.txt
+streamlit>=1.24
+pandas>=2.0
+numpy>=1.25
+plotly>=5.15
+requests>=2.31
+pydeck>=0.8
+python-dateutil>=2.8
+pytz>=2024.1
